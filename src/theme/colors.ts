@@ -1,0 +1,1 @@
+const colors={primary:'#4F46E5',text:'#111827',muted:'#6B7280',danger:'#DC2626',bg:'#ffffff'};export default colors;
